@@ -2,25 +2,25 @@ body {
     font-family: Arial, sans-serif;
     text-align: center;
     background-color: #f4f4f4;
-    padding-top: 200px;
     margin: 0;
+    padding: 20px;
   }
   
   .stopwatch-container {
-    margin: 50px auto;
+    margin: 30px auto 0;
     padding: 20px;
-    width: 300px;
+    width: min(360px, 90%);
     background-color: #fff;
     border: 2px solid #333;
     border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
   }
   
   #stopwatch {
     font-size: 3em;
     margin: 20px 0;
     color: #333;
-    border: 2px solid #007bff;
+    border: 2px solid deepskyblue;
     border-radius: 10px;
     padding: 10px;
     background-color: #f9f9f9;
@@ -37,11 +37,11 @@ body {
     cursor: pointer;
     border: none;
     border-radius: 5px;
-    background-color: #007bff;
+    background-color: #0158b4;
     color: white;
     transition: background-color 0.3s ease;
   }
   
   button:hover {
-    background-color: #0056b3;
+    background-color: #043d7a;
   }

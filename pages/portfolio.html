@@ -9,21 +9,8 @@
 
 </head>
 <body>
-    <header class="header">
-        <a href="portfolio.html" class = "logo">
-            <img src="https://preview.redd.it/which-straw-hat-jolly-roger-do-you-like-the-most-mine-is-v0-pdnxvrbbt8qb1.jpg?width=1280&format=pjpg&auto=webp&s=f48197b5bc1c1d33e593f74c073da8186ab0f689" alt="Hasnain's Portfolio Logo">
-            <span>Hasnain's<br></span>Portfolio
-        </a>
-        <nav class="navbar">
-            <a href="portfolio.html#about" class = "Active">About Me</a>
-            <a href="maintenance.html">Experiences</a>
-            <a href="common.html">Projects</a>
-            <a href="reviews.html">Reviews</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-        <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=hasnain.ashraf@g.bracu.ac.bd&su=Hello%20Hasnain" class="contact">Mail Me</a>
-
-    </header>
+    <div data-include="navbar1"></div>
+    <script src="../js/include-nav.js"></script>
 
     <section class = "home">
         <div class="home-stuff">
@@ -47,55 +34,32 @@
 
     <section id="about" class="about">
         <div class="ab-img">
-            <img src="../images/portfolio.jpg" alt="img">
+            <img src="../images/portfolio.jpg" alt="Hasnain Ashraf">
         </div>
         <div>
-            <h2 class="hd"> About <span>Me</span><br>
-            </h2>
-            <h3>Aspiring Frontend Developer</h3>
+            <h2 class="hd"> About <span>Me</span></h2>
+            <h3>Computer Science Undergraduate</h3>
             <p>
-                I am a computer science undergrad. I am currently studying in <a href="https://www.bracu.ac.bd/" title="Check the BRAC University webpage" class="brac-link">Brac University</a> which is located at Bangladesh. 
-                I like to play games. My favorite game genre is Souls-like games. Some of my favourite games include Sekiro, Elden Ring, Dark Souls, Skyrim, Red Dead Redemption 2 etc.<br>
-                One of my favourite quotes is "Those who live in death, should be left alone". It is from the game Elden Ring.<br>
-                Now something about my skills,<br> I am good with Data Structures and Algorithms and can work with database and PHP.
-                I plan to learn FullStack Development with Javascript. You can find some of my projects in the following link below.<br>
-                If you want to contact me you can reach me out on hasnainashraf003@gmail.com
+                I am pursuing a Bachelor of Science in Computer Science at BRAC University. I am developing skills in software development, programming, and foundational AI/ML concepts including basic neural networks and image processing. I am proficient in Python and Java, and familiar with full‑stack web development using Laravel/PHP, JavaScript (MERN) and Django. I enjoy applying computational approaches to problem‑solving through academic projects and practical applications.
             </p>
-            <a href="under-maintenance.html" class = "btn2">Projects</a>
+            <h4>Education</h4>
+            <ul class="edu-list">
+                <li><strong>BRAC University, Dhaka</strong> — BSc Computer Science (Jan 2023 – Jan 2027 expected)</li>
+                <li><strong>Shahan International School, Rangpur</strong> — A‑Levels, CGPA 4.50 (Jan 2020 – Jun 2022)</li>
+                <li><strong>International Indian School, Tabuk</strong> — 10th Grade CBSE (Apr 2017 – Mar 2019)</li>
+            </ul>
+            <h4>Skills</h4>
+            <p>Python, Java, C, JavaScript, PHP, SQL, HTML, CSS · MERN · Django · Laravel · MySQL · MongoDB</p>
+            <h4>Highlighted Project</h4>
+            <p><strong>Full‑Stack LinkedIn Clone</strong> — Built a responsive MERN application with user authentication, REST APIs, and persistent storage.</p>
+            <p class="contact-line">
+                <a href="https://linkedin.com/in/hasnain-ashraf-5b9623351" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Hasu121" target="_blank" rel="noopener">GitHub</a>
+            </p>
+            <a href="common.html" class="btn2">Projects</a>
         </div>
     </section>
 
-    <footer class="footer">
-        <div class="socials">
-            <a href="https://linkedin.com/in/hasnain-ashraf-5b9623351" title="Check my linkedin profile"><i class='bx bxl-linkedin-square'></i></a>
-            <a href="https://www.facebook.com/Hasuuu121" title="Message me on facebook"><i class='bx bxl-facebook-square'></i></a>
-            <a href="https://github.com/Hasu121" title="Check my github profile"><i class='bx bxl-github' ></i></a>
-            <a href="https://discord.gg/Djz3m774" title="Join Discord Server for CSE391"><i class='bx bxl-discord-alt'></i></a>
-        </div>
-        
-        <ul class="lat">
-            <li>
-                <a href="#">FAQ</a>
-            </li>
-            <li>
-                <a href="#about" class = "Active">About Me</a>
-            </li>
-            <li>
-                <a href="#">Experiences</a>
-            </li>
-            <li>
-                <a href="#">Projects</a>
-            </li>
-            <li>
-                <a href="contact.html">Contact</a>
-            </li>
-            <li>
-                <a href="#">Privacy Policy</a>
-            </li>
-        </ul>
-        <p class="copyrights"> 2025 Hasnain | All Right Reserved</p>
-
-    </footer>
+    <div data-include="footer"></div>
 
 </body>
 </html>

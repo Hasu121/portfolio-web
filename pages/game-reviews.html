@@ -9,61 +9,46 @@
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
 <body>
-    <header class="header">
-        <a href="portfolio.html" class="logo">
-            <img src="https://preview.redd.it/which-straw-hat-jolly-roger-do-you-like-the-most-mine-is-v0-pdnxvrbbt8qb1.jpg?width=1280&format=pjpg&auto=webp&s=f48197b5bc1c1d33e593f74c073da8186ab0f689" alt="Hasnain's Portfolio Logo">
-            <span>Hasnain's<br></span>Portfolio
-        </a>
-        <nav class="navbar">
-            <a href="portfolio.html#about" class = "Active">About Me</a>
-            <a href="maintenance.html">Experiences</a>
-            <a href="maintenance.html">Projects</a>
-            <a href="reviews.html">Reviews</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-        <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=hasnain.ashraf@g.bracu.ac.bd&su=Hello%20Hasnain" class="contact">Mail Me</a>
-    </header>
+    <div data-include="navbar1"></div>
+    <script src="../js/include-nav.js"></script>
 
     <section class="reviews-body">
+        <a class="back-btn" href="reviews.html">← Back to Reviews</a>
         <h1>Game Reviews</h1>
-        <p>Here are my reviews for some of my favorite games:</p>
-        <div class="review">
-            <p><strong>Sekiro: Shadows Die Twice</strong> - An amazing game with challenging combat.</p>
+        <p>Here are my reviews for some of my favorite games. I give a short take on what stood out and who I think will enjoy each title.</p>
+
+        <div class="review-row">
+            <div class="review-img"><img src="../images/sekiro.jpg" alt="Sekiro cover"></div>
+            <div class="review-content">
+                <h3>Sekiro: Shadows Die Twice</h3>
+                <p>Sekiro is a masterclass in precision combat and deliberate design. FromSoftware strips away some modern comforts and forces you to learn enemy patterns, posture breaks, and timing. The parry-based posture system rewards practice, while the vertical level design makes traversal feel purposeful.</p>
+                <p>Difficulty here is challenging but fair — deaths feel like lessons. Boss encounters are memorable, intense, and often require adapting your approach. If you enjoy tightly tuned combat, rewarding skill growth, and atmospheric world-building, Sekiro is essential.</p>
+                <p class="review-meta"><strong>Pros:</strong> Incredible combat, tight encounters. <strong>Cons:</strong> Steep learning curve.</p>
+            </div>
         </div>
-        <div class="review">
-            <p><strong>Elden Ring</strong> - A masterpiece of open-world design.</p>
+
+        <div class="review-row">
+            <div class="review-img"><img src="../images/elden.jpg" alt="Elden Ring cover"></div>
+            <div class="review-content">
+                <h3>Elden Ring</h3>
+                <p>Elden Ring expands the Souls formula into a hauntingly open world packed with variety. Exploration is the real star — there's a constant thrill of discovery, whether stumbling on a ruined castle, a hidden boss, or a strange NPC questline.</p>
+                <p>Combat keeps the satisfying weight of the series while offering more player choice through builds, mounts and magic. The game balances handcrafted encounters with emergent moments across a vast landscape, delivering both spectacle and intimate challenge.</p>
+                <p class="review-meta"><strong>Pros:</strong> Massive, rewarding exploration; deep build variety. <strong>Cons:</strong> Occasional pacing dips between major encounters.</p>
+            </div>
         </div>
+
+        <div class="review-row">
+            <div class="review-img"><img src="../images/ragnarok.jpg" alt="God of War Ragnarök cover"></div>
+            <div class="review-content">
+                <h3>God of War: Ragnarök</h3>
+                <p>God of War: Ragnarök refines the cinematic, character-driven action of its predecessor while expanding its scope. The narrative remains a highlight — tightly written, emotionally resonant, and propelled by fantastic performances. Combat feels visceral and varied, with satisfying combos, weapon upgrades, and strategic enemy design.</p>
+                <p>The game balances blockbuster set-pieces with quieter character moments, and the world design offers layered exploration and lore-rich locales. If you prefer story-led single-player experiences with strong production values and approachable yet deep combat, Ragnarök is a standout.</p>
+                <p class="review-meta"><strong>Pros:</strong> Strong narrative, excellent production; <strong>Cons:</strong> Some pacing and length concerns for players preferring tighter action loops.</p>
+            </div>
+        </div>
+
     </section>
 
-    <footer class="footer">
-        <div class="socials">
-            <a href="https://linkedin.com/in/hasnain-ashraf-5b9623351" title="Check my linkedin profile"><i class='bx bxl-linkedin-square'></i></a>
-            <a href="https://www.facebook.com/Hasuuu121" title="Message me on facebook"><i class='bx bxl-facebook-square'></i></a>
-            <a href="https://github.com/Hasu121" title="Check my github profile"><i class='bx bxl-github' ></i></a>
-            <a href="https://discord.gg/Djz3m774" title="Join Discord Server for CSE391"><i class='bx bxl-discord-alt'></i></a>
-        </div>
-        
-        <ul class="lat">
-            <li>
-                <a href="#">FAQ</a>
-            </li>
-            <li>
-                <a href="portfolio.html#about" class = "Active">About Me</a>
-            </li>
-            <li>
-                <a href="#">Experiences</a>
-            </li>
-            <li>
-                <a href="#">Projects</a>
-            </li>
-            <li>
-                <a href="contact.html">Contact</a>
-            </li>
-            <li>
-                <a href="#">Privacy Policy</a>
-            </li>
-        </ul>
-        <p class="copyrights"> 2025 Hasnain | All Right Reserved</p>
-    </footer>
+    <div data-include="footer"></div>
 </body>
 </html>

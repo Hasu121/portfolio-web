@@ -53,7 +53,8 @@ span{
 }
 
 .navbar a:hover,
-.navbar a.active{
+.navbar a.active,
+.navbar a.Active{
     color: deepskyblue;
     border-bottom: 3px solid transparent;
 }
@@ -75,3 +76,26 @@ span{
     box-shadow: 0 0 25px deepskyblue;
     color: aliceblue;
 }
+
+/* Back button used across review and common pages */
+.back-btn{
+    display: inline-block;
+    margin-bottom: 16px;
+    padding: 8px 12px;
+    background: deepskyblue;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+.back-btn:hover{ background: #0b84bf; }
+
+/* ensure page content sits below fixed header */
+html, body{
+    height: 100%;
+}
+body{
+    padding-top: 120px;
+}
+
+.contact{ cursor: pointer; }
