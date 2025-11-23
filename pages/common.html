@@ -4,21 +4,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/style.css">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <title>Common Template</title>
 </head>
 <body>
-    <header class="header">
-        <a href="portfolio.html" class="logo">
-            <img src="https://preview.redd.it/which-straw-hat-jolly-roger-do-you-like-the-most-mine-is-v0-pdnxvrbbt8qb1.jpg?width=1280&format=pjpg&auto=webp&s=f48197b5bc1c1d33e593f74c073da8186ab0f689" alt="Hasnain's Portfolio Logo">
-            <span>Hasnain's<br></span>Portfolio
-        </a>
-        <nav class="navbar">
-            <a href="fortune.html" class="active">Fortune</a>
-            <a href="to-do-list.html">To-Do-List</a>
-            <a href="stopwatch.html">Stopwatch</a>
-        </nav>
-        <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=hasnain.ashraf@g.bracu.ac.bd&su=Hello%20Hasnain" class="contact">Mail Me</a>
-    </header>
+    <div data-include="navbar2"></div>
+    <script src="../js/include-nav.js"></script>
+    <main class="common">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Hi, I'm Hasnain — Frontend Developer in progress</h1>
+                <p>Welcome to my portfolio. I build small interactive projects, explore game design, and enjoy solving problems with clean, maintainable code. Below are a few hands-on projects you can try right now.</p>
+                <p><a class="back-btn" href="portfolio.html">← Back to Portfolio</a></p>
+            </div>
+        </section>
+
+        <section class="projects">
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+                <article class="card">
+                    <h3>Stopwatch</h3>
+                    <p>A lightweight stopwatch with start/stop/reset and clean UI — useful for quick timing tasks.</p>
+                    <p><a class="back-btn" href="stopwatch.html">Try it</a></p>
+                </article>
+
+                <article class="card">
+                    <h3>To-Do List</h3>
+                    <p>A simple, local-storage backed task list to track what matters. Add, delete, and persist tasks locally.</p>
+                    <p><a class="back-btn" href="to-do-list.html">Open</a></p>
+                </article>
+
+                <article class="card">
+                    <h3>Fortune Generator</h3>
+                    <p>Small interactive toy that generates bite-sized fortunes and lets you tweak styling for fun.</p>
+                    <p><a class="back-btn" href="fortune.html">Play</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section class="about-contact">
+            <h2>About Me</h2>
+            <p>I study Computer Science and enjoy frontend development and game design. I'm learning full-stack JavaScript and building small projects to practice UI, DOM scripting, and responsive design.</p>
+            <p>Want to reach out? <a href="contact.html">Contact me</a> or send an email.</p>
+        </section>
+    </main>
 </body>
 </html>

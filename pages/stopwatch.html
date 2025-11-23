@@ -8,18 +8,8 @@
   <link rel="stylesheet" href="../css/stopwatch_style.css">
 </head>
 <body>
-  <header class="header">
-    <a href="portfolio.html" class="logo">
-      <img src="https://preview.redd.it/which-straw-hat-jolly-roger-do-you-like-the-most-mine-is-v0-pdnxvrbbt8qb1.jpg?width=1280&format=pjpg&auto=webp&s=f48197b5bc1c1d33e593f74c073da8186ab0f689" alt="Hasnain's Portfolio Logo">
-      <span>Hasnain's<br></span>Portfolio
-    </a>
-    <nav class="navbar">
-      <a href="fortune.html">Fortune</a>
-      <a href="to-do-list.html">To-Do-List</a>
-      <a href="stopwatch.html" class="active">Stopwatch</a>
-    </nav>
-    <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=hasnain.ashraf@g.bracu.ac.bd&su=Hello%20Hasnain" class="contact">Mail Me</a>
-  </header>
+  <div data-include="navbar2"></div>
+  <script src="../js/include-nav.js"></script>
 
   <div class="stopwatch-container">
     <div id="stopwatch">0</div>
@@ -29,39 +19,6 @@
       <button onclick="resetStopwatch()">Reset</button>
     </div>
   </div>
-
-  <script>
-    let timer;
-    let seconds = 0;
-    const stopwatchDisplay = document.getElementById("stopwatch");
-
-    function startStopwatch(){
-      if (!timer) {
-        timer = setInterval(updateStopwatch, 3000); // Increment every 3 seconds
-      }
-    }
-
-    function stopStopwatch(){
-      clearInterval(timer);
-      timer = null;
-    }
-
-    function resetStopwatch(){
-      clearInterval(timer);
-      timer = null;
-      seconds = 0;
-      stopwatchDisplay.textContent = seconds;
-    }
-
-    function updateStopwatch(){
-      seconds += 3;
-      if (seconds > 30) {
-        clearInterval(timer);
-        timer = null;
-        seconds = 30;
-      }
-      stopwatchDisplay.textContent = seconds;
-    }
-  </script>
+  <script src="../js/stopwatch.js"></script>
 </body>
 </html>

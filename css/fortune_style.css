@@ -3,7 +3,7 @@ body{
   text-align: center;
   background-color: #f4f4f4;
   margin: 0;
-  padding: 175px 20px 20px;
+  padding: 20px;
 }
 
 .fortune-content{
@@ -13,13 +13,13 @@ body{
 }
 
 #fortune-box{
-  margin: 50px auto;
-  padding: 20px;
-  width: 60%;
+  margin: 30px auto 0;
+  padding: 24px;
+  width: min(720px, 90%);
   border: 2px solid #333;
   background-color: #fff;
   border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
 }
 
 #fortune-text{
@@ -33,15 +33,15 @@ body{
 
 button{
   margin: 5px;
-  padding: 10px 20px;
+  padding: 8px 10px;
   font-size: 1em;
   cursor: pointer;
   border: none;
   border-radius: 5px;
-  background-color: #007bff;
+  background-color: #0158b4;
   color: white;
 }
 
 button:hover{
-  background-color: #0056b3;
+  background-color: #2787ec;
 }
