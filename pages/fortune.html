@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortune Generator</title>
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/fortune_style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="portfolio.html" class="logo">
+            <img src="https://preview.redd.it/which-straw-hat-jolly-roger-do-you-like-the-most-mine-is-v0-pdnxvrbbt8qb1.jpg?width=1280&format=pjpg&auto=webp&s=f48197b5bc1c1d33e593f74c073da8186ab0f689" alt="Hasnain's Portfolio Logo">
+            <span>Hasnain's<br></span>Portfolio
+        </a>
+        <nav class="navbar">
+            <a href="fortune.html" class="active">Fortune</a>
+            <a href="to-do-list.html">To-Do-List</a>
+            <a href="stopwatch.html">Stopwatch</a>
+        </nav>
+        <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=hasnain.ashraf@g.bracu.ac.bd&su=Hello%20Hasnain" class="contact">Mail Me</a>
+    </header>
+
+    <div class="fortune-content">
+        <div id="fortune-box">
+            <p id="fortune-text">Your fortune will appear here.</p>
+        </div>
+        <div class="button-container">
+            <button onclick="changeFontColor()">Change Font Color</button>
+            <button onclick="changeBackgroundColor()">Change Background Color</button> <!-- Fixed function name -->
+            <button onclick="changeBorderColor()">Change Border Color</button> <!-- Fixed function name -->
+            <button onclick="changeFontSize()">Change Font Size</button>
+        </div>
+    </div>
+
+    <script>
+        const fortunes = [
+            "True wisdom comes not from knowledge, but from understanding.",
+            "The best way to predict the future is to create it.",
+            "Be yourself, because everyone else is taken.",
+            "Success is a journey, not a destination.",
+            "Every moment is a fresh beginning.",
+            "You are capable of more than you know.",
+            "The only limit is the one you set yourself.",
+            "Happiness is not something ready-made. It comes from your own actions.",
+            "Believe you can and you're halfway there.",
+            "The only way to do great work is to love what you do.",
+            "Your time is limited, don't waste it living someone else's life."
+        ];
+
+        const fortuneText = document.getElementById("fortune-text");
+        const fortuneBox = document.getElementById("fortune-box");
+
+        window.onload = function(){
+            const randomFortune = fortunes[Math.floor(Math.random() * fortunes.length)];
+            fortuneText.textContent = randomFortune;
+        };
+
+        function changeFontColor(){
+            const colors = ["#ff0000", "#00ff00", "#0000ff", "#ff00ff"];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            fortuneText.style.color = randomColor;
+        }
+
+        function changeBackgroundColor(){
+            const colors = ["#ffcccb", "#cbf1cb", "#cbe1f1", "#f1cbe1"];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            fortuneBox.style.backgroundColor = randomColor;
+        }
+
+        function changeBorderColor(){
+            const colors = ["#ff0000", "#00ff00", "#0000ff", "#ff00ff"];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            fortuneBox.style.borderColor = randomColor;
+        }
+
+        function changeFontSize(){
+            const sizes = ["1.5em", "2em", "2.5em"];
+            const families = ["Arial", "Georgia", "Courier New"];
+            const randomSize = sizes[Math.floor(Math.random() * sizes.length)];
+            const randomFamily = families[Math.floor(Math.random() * families.length)];
+            fortuneText.style.fontSize = randomSize;
+            fortuneText.style.fontFamily = randomFamily;
+        }
+    </script>
+</body>
+</html>

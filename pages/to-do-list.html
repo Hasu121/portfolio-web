@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/to-do-list_style.css">
+
+</head>
+<body>
+  <header class="header">
+    <a href="portfolio.html" class="logo">
+        <img src="https://preview.redd.it/which-straw-hat-jolly-roger-do-you-like-the-most-mine-is-v0-pdnxvrbbt8qb1.jpg?width=1280&format=pjpg&auto=webp&s=f48197b5bc1c1d33e593f74c073da8186ab0f689" alt="Hasnain's Portfolio Logo">
+        <span>Hasnain's<br></span>Portfolio
+    </a>
+    <nav class="navbar">
+        <a href="fortune.html" class="active">Fortune</a>
+        <a href="to-do-list.html">To-Do-List</a>
+        <a href="stopwatch.html">Stopwatch</a>
+    </nav>
+    <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=hasnain.ashraf@g.bracu.ac.bd&su=Hello%20Hasnain" class="contact">Mail Me</a>
+  </header>
+  <div id="todo-container">
+    <input type="text" id="task-input" placeholder="Enter a new task">
+    <button id="add-task" onclick="addTask()">Add Task</button>
+    <ul id="task-list"></ul>
+  </div>
+
+  <script>
+    const taskInput = document.getElementById("task-input");
+    const taskList = document.getElementById("task-list");
+
+    window.onload = function() {
+      const savedTasks = JSON.parse(localStorage.getItem("tasks")) || [];
+      savedTasks.forEach(task => {
+        addTaskToDOM(task);
+      });
+    };
+
+    function addTask(){
+      const taskText = taskInput.value.trim();
+      if (taskText !== "") {
+        addTaskToDOM(taskText);
+        saveTask(taskText);
+        taskInput.value = "";
+      }
+    }
+
+    function addTaskToDOM(taskText){
+      const taskItem = document.createElement("li");
+      taskItem.className = "task-item";
+      taskItem.innerHTML = `
+        <span>${taskText}</span>
+        <button class="delete-btn" onclick="deleteTask(this)">Delete</button>
+      `;
+      taskList.appendChild(taskItem);
+    }
+
+    function saveTask(taskText){
+      const savedTasks = JSON.parse(localStorage.getItem("tasks")) || [];
+      savedTasks.push(taskText);
+      localStorage.setItem("tasks", JSON.stringify(savedTasks));
+    }
+
+    function deleteTask(button){
+      const taskItem = button.parentElement;
+      const taskText = taskItem.querySelector("span").textContent;
+      taskList.removeChild(taskItem);
+
+      const savedTasks = JSON.parse(localStorage.getItem("tasks")) || [];
+      const updatedTasks = savedTasks.filter(task => task !== taskText);
+      localStorage.setItem("tasks", JSON.stringify(updatedTasks));
+    }
+  </script>
+</body>
+</html>
